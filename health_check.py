@@ -61,7 +61,6 @@ elif systolic >= 120 and diastolic < 80:
 else:
     print(f"Your blood pressure is: {systolic}/{diastolic} mmHg, this is within the normal range.")
 
-
 if temperature >= 40:
     print(f"Your body temperature is: {temperature}°C, you have a very high fever. Please seek emergency care immediately.")
 elif temperature >= 39.5:
