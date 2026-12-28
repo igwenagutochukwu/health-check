@@ -26,3 +26,24 @@ Checks are ordered most dangerous first, so emergency values are never hidden by
 
 ```bash
 python health_check.py
+```
+
+## Example
+
+```text
+What is your systolic blood pressure? 185
+What is your diastolic blood pressure? 90
+Your blood pressure is: 185/90 mmHg, this is a hypertensive crisis, seek emergency care immediately.
+```
+
+## What I learned
+
+- Taking typed input with `int()` and `float()`
+- Cleaning text input with `.strip().title()`
+- Using `if / elif / else` for ranges
+- Combining conditions with `and` / `or`
+- Why condition order matters in triage logic
+
+## Disclaimer
+
+This is a learning project, not medical advice. It does not replace a healthcare professional.
